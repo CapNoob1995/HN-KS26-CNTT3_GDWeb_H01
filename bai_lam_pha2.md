@@ -3,7 +3,7 @@
 - **Mã đề:** 03
 - **Họ tên:**Bùi Quang Huy
 - **Lớp:**CNTT3
-- **Link repository:**
+- **Link repository:**https://github.com/CapNoob1995/HN-KS26-CNTT3_GDWeb_H01
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://share.gemini.google/NEhNhjJMEmFr
 
